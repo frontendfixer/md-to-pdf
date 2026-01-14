@@ -25,7 +25,7 @@ project/
 │   ├── api.md
 │   └── guide.md
 ├── pdf/
-├── md-to-pdf.js
+├── index.js
 ├── package.json
 └── README.md
 ```
@@ -52,7 +52,7 @@ npm install marked puppeteer
 ## Usage
 
 ```bash
-node md-to-pdf.js
+node index.js
 ```
 
 ### Execution Flow
@@ -65,7 +65,7 @@ node md-to-pdf.js
 
 ## Styling
 
-PDF styling is controlled via inline CSS in `md-to-pdf.js`.  
+PDF styling is controlled via inline CSS in `index.js`.  
 You may customize fonts, spacing, tables, and code blocks directly in the `<style>` section.
 
 ---
@@ -116,5 +116,5 @@ Add a license file if distributing publicly.
 
 ```bash
 npm install
-node md-to-pdf.js
+node index.js
 ```
